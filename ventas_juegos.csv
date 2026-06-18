@@ -1,0 +1,8 @@
+id_ticket,fecha,cliente,genero_cliente,pais,producto,categoria,precio_unitario,cantidad,total
+1001,2026-06-01,Alejandro,Masculino,España,Zelda: TotK,Aventura,69.90,1,69.90
+1002,2026-06-01,Sofía,Femenino,México,Elden Ring,RPG,59.90,1,59.90
+1003,2026-06-02,Carlos,Masculino,España,Mario Odyssey,Plataformas,49.90,2,99.80
+1004,2026-06-02,Lucía,Femenino,Argentina,Zelda: TotK,Aventura,69.90,1,
+1005,2026-06-03,Mateo,Masculino,España,Elden Ring,RPG,59.90,-1,-59.90
+1006,2026-06-03,Sofía,Femenino,México,Elden Ring,RPG,59.90,1,59.90
+1007,2026-06-04,Elena,Femenino,Colombia,Animal Crossing,Simulación,49.90,1,49.90
